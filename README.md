@@ -79,7 +79,6 @@ claims-denials-revenue-cycle-analytics/
 |   |-- run_claims_denials_pipeline.py
 |   |-- serve_dashboard.py
 |   |-- build_static_site.py
-|   |-- render_blueprints_to_pdf.mjs
 |
 |-- tests/
 |   |-- test_pipeline.py
@@ -93,7 +92,6 @@ claims-denials-revenue-cycle-analytics/
 |   |-- dashboard_spec.md
 |   |-- data_dictionary.md
 |   |-- data_sources.md
-|   |-- github_publication_checklist.md
 |   |-- kpi_dictionary.md
 |   |-- model_cards.md
 |   |-- simulation_methodology.md
@@ -101,9 +99,6 @@ claims-denials-revenue-cycle-analytics/
 |-- data/
 |   |-- raw/
 |       |-- custom_claims_template.csv
-|
-|-- reports/
-|   |-- pdf/
 |
 |-- .github/
 |   |-- workflows/
